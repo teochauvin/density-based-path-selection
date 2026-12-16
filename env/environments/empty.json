@@ -1,0 +1,14 @@
+{
+    "env_id": "33de06bc322646a5b758aec236da9b93",
+    "N_objects": 10,
+    "city": "empty",
+    "buffer_distance": 500.0,
+    "safe_margin": 30.0,
+    "height": 20.0,
+    "geometries": [],
+    "water": [],
+    "roads": {
+        "nodes": {},
+        "edges": []
+    }
+}

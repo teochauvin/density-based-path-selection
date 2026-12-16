@@ -1,0 +1,13 @@
+{
+    "environment_name": "random10-seed101",
+    "seed": 101,
+    "time_step": 0.1,
+    "separation": 15.0,
+    "time_horizon": 10.0,
+    "flow_density": 0.6,
+    "time_uncertainty": 2.0, 
+    "density_threshold": 0.5, 
+    "K_alternative_paths": 20, 
+    "max_simulation_duration": 1000.0,
+    "collision_avoidance_algorithm": "rvo"
+}
